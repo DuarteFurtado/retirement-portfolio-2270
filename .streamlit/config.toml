@@ -1,0 +1,13 @@
+[theme]
+base = "dark"
+primaryColor = "#FF6F7D"
+backgroundColor = "#120E11"
+secondaryBackgroundColor = "#261A20"
+textColor = "#F8F1F2"
+font = "sans serif"
+headingFont = "serif"
+headingFontSizes = ["3rem", "1.85rem", "1.3rem"]
+
+[theme.sidebar]
+backgroundColor = "#1B1318"
+secondaryBackgroundColor = "#332027"

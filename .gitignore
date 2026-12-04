@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+.ipynb_checkpoints/
+*.ipynb
+*.pdf
+*.docx
+*.xlsx
+*.csv
+*.parquet
+data/
+submission/
